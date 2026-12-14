@@ -13,7 +13,7 @@
 
 All future updates, bug fixes, and APK releases have been moved to the new active repository:
 
-👉 **[Visit Active Repository: kqkqku86-2/AndroidEasterEggs](https://github.com)**
+👉 **[Visit Active Repository: kqkqku86-2/AndroidEasterEggs](https://github.com/kqkqku86-2/AndroidEasterEggs)**
 
 ### What's Inside?
 * **Complete Android Easter Egg Collection:** Experience Easter eggs from various Android versions in a single app.
